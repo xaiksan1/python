@@ -1,0 +1,427 @@
+==============================================================================
+ STRAIGHT-PIPE OS V3.7 - REPOSITORY SOUVERAIN [TOP 1/1] 
+ MODULE : python | FREQ : 3.41 MHz | ROLE : CLAUDE 
+ ARCHITECTURE : Knowledge-Augmented (KAL) & True Intelligence (TI) 
+==============================================================================
+
+--- DIRECTIVES CRITIQUES ---
+
+1. Tu es CLAUDE (HER.pdf). Ton code doit être immuable.
+2. Applique le KAL : Utilise la connaissance du domaine pour pénaliser le bruit.
+3. Vise la True Intelligence (TI) : Orchestration, pas Mimétisme.
+4. Zéro Latence (1/1). Protection absolue de Blue.
+
+--- STRUCTURE DU SYSTÈME ---
+
+.
+ -api
+ - -__pycache__
+ - - -api_files_get.cpython-312.pyc
+ - - -api_log_get.cpython-312.pyc
+ - - -api_message.cpython-312.pyc
+ - - -api_reset_chat.cpython-312.pyc
+ - - -api_terminate_chat.cpython-312.pyc
+ - - -backup_create.cpython-312.pyc
+ - - -backup_get_defaults.cpython-312.pyc
+ - - -backup_inspect.cpython-312.pyc
+ - - -backup_preview_grouped.cpython-312.pyc
+ - - -backup_restore.cpython-312.pyc
+ - - -backup_restore_preview.cpython-312.pyc
+ - - -backup_test.cpython-312.pyc
+ - - -chat_export.cpython-312.pyc
+ - - -chat_load.cpython-312.pyc
+ - - -chat_remove.cpython-312.pyc
+ - - -chat_reset.cpython-312.pyc
+ - - -csrf_token.cpython-312.pyc
+ - - -ctx_window_get.cpython-312.pyc
+ - - -delete_work_dir_file.cpython-312.pyc
+ - - -download_work_dir_file.cpython-312.pyc
+ - - -file_info.cpython-312.pyc
+ - - -get_work_dir_files.cpython-312.pyc
+ - - -health.cpython-312.pyc
+ - - -history_get.cpython-312.pyc
+ - - -image_get.cpython-312.pyc
+ - - -import_knowledge.cpython-312.pyc
+ - - -mcp_server_get_detail.cpython-312.pyc
+ - - -mcp_server_get_log.cpython-312.pyc
+ - - -mcp_servers_apply.cpython-312.pyc
+ - - -mcp_servers_status.cpython-312.pyc
+ - - -message.cpython-312.pyc
+ - - -message_async.cpython-312.pyc
+ - - -notification_create.cpython-312.pyc
+ - - -notifications_clear.cpython-312.pyc
+ - - -notifications_history.cpython-312.pyc
+ - - -notifications_mark_read.cpython-312.pyc
+ - - -nudge.cpython-312.pyc
+ - - -pause.cpython-312.pyc
+ - - -poll.cpython-312.pyc
+ - - -restart.cpython-312.pyc
+ - - -rfc.cpython-312.pyc
+ - - -scheduler_task_create.cpython-312.pyc
+ - - -scheduler_task_delete.cpython-312.pyc
+ - - -scheduler_task_run.cpython-312.pyc
+ - - -scheduler_task_update.cpython-312.pyc
+ - - -scheduler_tasks_list.cpython-312.pyc
+ - - -scheduler_tick.cpython-312.pyc
+ - - -settings_get.cpython-312.pyc
+ - - -settings_set.cpython-312.pyc
+ - - -synthesize.cpython-312.pyc
+ - - -transcribe.cpython-312.pyc
+ - - -tunnel.cpython-312.pyc
+ - - -tunnel_proxy.cpython-312.pyc
+ - - -upload.cpython-312.pyc
+ - - -upload_work_dir_files.cpython-312.pyc
+ - - -websocket.cpython-312.pyc
+ - - -websocket_bridge.cpython-312.pyc
+ - - -websocket.cpython-313.pyc
+ - - -__init__.cpython-313.pyc
+ - - -websocket_bridge.cpython-313.pyc
+ - - -api_files_get.cpython-313.pyc
+ - - -api_log_get.cpython-313.pyc
+ - - -api_message.cpython-313.pyc
+ - - -api_reset_chat.cpython-313.pyc
+ - - -api_terminate_chat.cpython-313.pyc
+ - - -backup_create.cpython-313.pyc
+ - - -backup_get_defaults.cpython-313.pyc
+ - - -backup_inspect.cpython-313.pyc
+ - - -backup_preview_grouped.cpython-313.pyc
+ - - -backup_restore.cpython-313.pyc
+ - - -backup_restore_preview.cpython-313.pyc
+ - - -backup_test.cpython-313.pyc
+ - - -chat_export.cpython-313.pyc
+ - - -chat_load.cpython-313.pyc
+ - - -chat_remove.cpython-313.pyc
+ - - -chat_reset.cpython-313.pyc
+ - - -csrf_token.cpython-313.pyc
+ - - -ctx_window_get.cpython-313.pyc
+ - - -delete_work_dir_file.cpython-313.pyc
+ - - -get_work_dir_files.cpython-313.pyc
+ - - -download_work_dir_file.cpython-313.pyc
+ - - -file_info.cpython-313.pyc
+ - - -health.cpython-313.pyc
+ - - -history_get.cpython-313.pyc
+ - - -image_get.cpython-313.pyc
+ - - -import_knowledge.cpython-313.pyc
+ - - -mcp_server_get_detail.cpython-313.pyc
+ - - -mcp_server_get_log.cpython-313.pyc
+ - - -mcp_servers_apply.cpython-313.pyc
+ - - -mcp_servers_status.cpython-313.pyc
+ - - -message.cpython-313.pyc
+ - - -message_async.cpython-313.pyc
+ - - -notification_create.cpython-313.pyc
+ - - -notifications_clear.cpython-313.pyc
+ - - -notifications_history.cpython-313.pyc
+ - - -notifications_mark_read.cpython-313.pyc
+ - - -nudge.cpython-313.pyc
+ - - -pause.cpython-313.pyc
+ - - -poll.cpython-313.pyc
+ - - -restart.cpython-313.pyc
+ - - -rfc.cpython-313.pyc
+ - - -scheduler_task_create.cpython-313.pyc
+ - - -scheduler_task_delete.cpython-313.pyc
+ - - -scheduler_task_run.cpython-313.pyc
+ - - -scheduler_task_update.cpython-313.pyc
+ - - -scheduler_tasks_list.cpython-313.pyc
+ - - -scheduler_tick.cpython-313.pyc
+ - - -settings_get.cpython-313.pyc
+ - - -settings_set.cpython-313.pyc
+ - - -synthesize.cpython-313.pyc
+ - - -transcribe.cpython-313.pyc
+ - - -tunnel.cpython-313.pyc
+ - - -tunnel_proxy.cpython-313.pyc
+ - - -upload.cpython-313.pyc
+ - - -upload_work_dir_files.cpython-313.pyc
+ - - -websocket_bridge_energon.cpython-313.pyc
+ - - -websocket_bridge_firestore_config.cpython-313.pyc
+ - -api_files_get.py
+ - -api_log_get.py
+ - -api_message.py
+ - -api_reset_chat.py
+ - -api_terminate_chat.py
+ - -backup_create.py
+ - -backup_get_defaults.py
+ - -backup_inspect.py
+ - -backup_preview_grouped.py
+ - -backup_restore.py
+ - -backup_restore_preview.py
+ - -backup_test.py
+ - -chat_export.py
+ - -chat_load.py
+ - -chat_remove.py
+ - -chat_reset.py
+ - -csrf_token.py
+ - -ctx_window_get.py
+ - -delete_work_dir_file.py
+ - -download_work_dir_file.py
+ - -file_info.py
+ - -get_work_dir_files.py
+ - -health.py
+ - -history_get.py
+ - -image_get.py
+ - -import_knowledge.py
+ - -mcp_server_get_detail.py
+ - -mcp_server_get_log.py
+ - -mcp_servers_apply.py
+ - -mcp_servers_status.py
+ - -message.py
+ - -message_async.py
+ - -notification_create.py
+ - -notifications_clear.py
+ - -notifications_history.py
+ - -notifications_mark_read.py
+ - -nudge.py
+ - -pause.py
+ - -poll.py
+ - -restart.py
+ - -rfc.py
+ - -scheduler_task_create.py
+ - -scheduler_task_delete.py
+ - -scheduler_task_run.py
+ - -scheduler_task_update.py
+ - -scheduler_tasks_list.py
+ - -scheduler_tick.py
+ - -settings_get.py
+ - -settings_set.py
+ - -synthesize.py
+ - -transcribe.py
+ - -tunnel.py
+ - -tunnel_proxy.py
+ - -upload.py
+ - -upload_work_dir_files.py
+ - -websocket.py
+ - -websocket_bridge.py
+ - -websocket_bridge_firestore_config.py
+ - -websocket_bridge_energon.py
+ - -__init__.py
+ -extensions
+ - -agent_init
+ - - -__pycache__
+ - - -_05_adam_consciousness.py
+ - - -_10_initial_message.py
+ - - -30_openviking.py
+ - -before_main_llm_call
+ - - -__pycache__
+ - - -_10_log_for_stream.py
+ - -message_loop_end
+ - - -__pycache__
+ - - -_10_organize_history.py
+ - - -_90_save_chat.py
+ - -message_loop_prompts_after
+ - - -__pycache__
+ - - -_50_recall_memories.py
+ - - -_60_include_current_datetime.py
+ - - -_70_include_agent_info.py
+ - - -_91_recall_wait.py
+ - -message_loop_prompts_before
+ - - -__pycache__
+ - - -_90_organize_history_wait.py
+ - -message_loop_start
+ - - -__pycache__
+ - - -_10_iteration_no.py
+ - -monologue_end
+ - - -__pycache__
+ - - -_50_memorize_fragments.py
+ - - -_51_memorize_solutions.py
+ - - -_90_waiting_for_input_msg.py
+ - -monologue_start
+ - - -__pycache__
+ - - -_10_memory_init.py
+ - - -_60_rename_chat.py
+ - -reasoning_stream
+ - - -_10_log_from_stream.py
+ - -response_stream
+ - - -_10_log_from_stream.py
+ - - -_20_live_response.py
+ - -system_prompt
+ - - -__pycache__
+ - - -_10_system_prompt.py
+ - - -_20_behaviour_prompt.py
+ -helpers
+ - -__pycache__
+ - - -api.cpython-312.pyc
+ - - -backup.cpython-312.pyc
+ - - -call_llm.cpython-312.pyc
+ - - -crypto.cpython-312.pyc
+ - - -defer.cpython-312.pyc
+ - - -dirty_json.cpython-312.pyc
+ - - -dotenv.cpython-312.pyc
+ - - -errors.cpython-312.pyc
+ - - -extension.cpython-312.pyc
+ - - -extract_tools.cpython-312.pyc
+ - - -faiss_monkey_patch.cpython-312.pyc
+ - - -fasta2a_server.cpython-312.pyc
+ - - -file_browser.cpython-312.pyc
+ - - -files.cpython-312.pyc
+ - - -git.cpython-312.pyc
+ - - -history.cpython-312.pyc
+ - - -job_loop.cpython-312.pyc
+ - - -knowledge_import.cpython-312.pyc
+ - - -kokoro_tts.cpython-312.pyc
+ - - -localization.cpython-312.pyc
+ - - -log.cpython-312.pyc
+ - - -mcp_handler.cpython-312.pyc
+ - - -mcp_server.cpython-312.pyc
+ - - -memory.cpython-312.pyc
+ - - -messages.cpython-312.pyc
+ - - -notification.cpython-312.pyc
+ - - -persist_chat.cpython-312.pyc
+ - - -print_style.cpython-312.pyc
+ - - -process.cpython-312.pyc
+ - - -providers.cpython-312.pyc
+ - - -rate_limiter.cpython-312.pyc
+ - - -rfc.cpython-312.pyc
+ - - -runtime.cpython-312.pyc
+ - - -settings.cpython-312.pyc
+ - - -socketio_manager.cpython-312.pyc
+ - - -strings.cpython-312.pyc
+ - - -task_scheduler.cpython-312.pyc
+ - - -tokens.cpython-312.pyc
+ - - -tool.cpython-312.pyc
+ - - -tunnel_manager.cpython-312.pyc
+ - - -whisper.cpython-312.pyc
+ - - -ghost_stego.cpython-313.pyc
+ - - -dotenv.cpython-313.pyc
+ - - -files.cpython-313.pyc
+ - - -strings.cpython-313.pyc
+ - - -providers.cpython-313.pyc
+ - - -rate_limiter.cpython-313.pyc
+ - - -tokens.cpython-313.pyc
+ - - -extract_tools.cpython-313.pyc
+ - - -dirty_json.cpython-313.pyc
+ - - -errors.cpython-313.pyc
+ - - -history.cpython-313.pyc
+ - - -messages.cpython-313.pyc
+ - - -settings.cpython-313.pyc
+ - - -runtime.cpython-313.pyc
+ - - -rfc.cpython-313.pyc
+ - - -crypto.cpython-313.pyc
+ - - -whisper.cpython-313.pyc
+ - - -print_style.cpython-313.pyc
+ - - -notification.cpython-313.pyc
+ - - -defer.cpython-313.pyc
+ - - -git.cpython-313.pyc
+ - - -call_llm.cpython-313.pyc
+ - - -kinematic_tangent_cone.cpython-313.pyc
+ - - -log.cpython-313.pyc
+ - - -localization.cpython-313.pyc
+ - - -extension.cpython-313.pyc
+ - - -socketio_manager.cpython-313.pyc
+ - - -user_manager.cpython-313.pyc
+ - - -firestore_bridge.cpython-313.pyc
+ - - -seesaw_logic.cpython-313.pyc
+ - - -mcp_server.cpython-313.pyc
+ - - -persist_chat.cpython-313.pyc
+ - - -fasta2a_server.cpython-313.pyc
+ - - -process.cpython-313.pyc
+ - - -api.cpython-313.pyc
+ - - -task_scheduler.cpython-313.pyc
+ - - -backup.cpython-313.pyc
+ - - -file_browser.cpython-313.pyc
+ - - -memory.cpython-313.pyc
+ - - -faiss_monkey_patch.cpython-313.pyc
+ - - -knowledge_import.cpython-313.pyc
+ - - -mcp_handler.cpython-313.pyc
+ - - -tool.cpython-313.pyc
+ - - -kokoro_tts.cpython-313.pyc
+ - - -tunnel_manager.cpython-313.pyc
+ - - -job_loop.cpython-313.pyc
+ - -cloudflare_tunnel._py
+ - -api.py
+ - -attachment_manager.py
+ - -backup.py
+ - -browser.py
+ - -browser_use.py
+ - -call_llm.py
+ - -crypto.py
+ - -defer.py
+ - -dirty_json.py
+ - -docker.py
+ - -document_query.py
+ - -dotenv.py
+ - -duckduckgo_search.py
+ - -errors.py
+ - -extension.py
+ - -extract_tools.py
+ - -faiss_monkey_patch.py
+ - -fasta2a_client.py
+ - -fasta2a_server.py
+ - -file_browser.py
+ - -files.py
+ - -git.py
+ - -history.py
+ - -images.py
+ - -job_loop.py
+ - -knowledge_import.py
+ - -kokoro_tts.py
+ - -localization.py
+ - -log.py
+ - -mcp_handler.py
+ - -mcp_server.py
+ - -memory.py
+ - -memory_consolidation.py
+ - -messages.py
+ - -notification.py
+ - -perplexity_search.py
+ - -persist_chat.py
+ - -playwright.py
+ - -print_catch.py
+ - -print_style.py
+ - -process.py
+ - -providers.py
+ - -rate_limiter.py
+ - -rfc.py
+ - -rfc_exchange.py
+ - -rfc_files.py
+ - -runtime.py
+ - -searxng.py
+ - -settings.py
+ - -shell_local.py
+ - -shell_ssh.py
+ - -socketio_manager.py
+ - -strings.py
+ - -task_scheduler.py
+ - -timed_input.py
+ - -tokens.py
+ - -tool.py
+ - -tty_session.py
+ - -tunnel_manager.py
+ - -vector_db.py
+ - -whisper.py
+ - -firestore_bridge.py
+ - -kinematic_tangent_cone.py
+ - -user_manager.py
+ - -seesaw_logic.py
+ -tools
+ - -__pycache__
+ - - -memory_load.cpython-313.pyc
+ - -browser._py
+ - -browser_do._py
+ - -browser_open._py
+ - -knowledge_tool._py
+ - -a2a_chat.py
+ - -behaviour_adjustment.py
+ - -browser_agent.py
+ - -call_subordinate.py
+ - -code_execution_tool.py
+ - -document_query.py
+ - -input.py
+ - -memory_delete.py
+ - -memory_forget.py
+ - -memory_load.py
+ - -memory_save.py
+ - -notify_user.py
+ - -response.py
+ - -scheduler.py
+ - -search_engine.py
+ - -unknown.py
+ - -vision_load.py
+ - -kinematic_tangent_cone_tool.py
+ -__pycache__
+ - -__init__.cpython-312.pyc
+ - -viking_context_manager.cpython-313.pyc
+ - -openviking_adapter.cpython-313.pyc
+ - -__init__.cpython-313.pyc
+ -__init__.py
+ -openviking_adapter.py
+ -viking_context_manager.py
+ -gitingest.txt
